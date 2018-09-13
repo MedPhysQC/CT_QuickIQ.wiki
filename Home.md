@@ -1,15 +1,18 @@
 # QC QuickIQ Module
-## Abstract
+
+## Summary
 This module reproduces the QuickIQ analyses of Philips CT scanners, but also works for Siemens CT scanners. On both scanners, the default scanner phantom should be used.
 
 ## Status
 Released.
 
 ## Dependencies
-### system
+### Packages (apt/yum)
+
 None
 
-### pip
+### Packages (pip)
+
 * pillow
 * numpy
 * pydicom
