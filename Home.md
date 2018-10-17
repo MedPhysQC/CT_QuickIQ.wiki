@@ -1,7 +1,7 @@
 # QC QuickIQ Module
 
 ## Summary
-This module reproduces the QuickIQ analyses of Philips CT scanners, but also works for Siemens CT scanners. On both scanners, the default scanner phantom should be used.
+This module reproduces the QuickIQ analyses of Philips CT scanners, but also works for Siemens CT scanners. On both scanners, the default scanner phantom should be used. As each phantom has its own unique composition of materials, the HU values of the materials provided in the config files should be adjusted to match the actual values of the materials used in your phantom.
 
 ## Status
 Released.
